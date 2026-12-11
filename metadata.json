@@ -1,0 +1,6 @@
+{
+  "name": "Rumble CPM Studio",
+  "description": "Mobile-first dark Windows-inspired creator operations, diagnostics, workflow automation, and multilingual AI workspace for Rumble CPM Work 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

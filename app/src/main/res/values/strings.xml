@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Rumble CPM Studio</string>
+    <string name="workspace_title">RUMBLE CPM WORK 2026</string>
+    <string name="workspace_subtitle">2000X ULTRA AI AUTOMATION</string>
+    <string name="compliance_notice">Compliant Creator Ops Mode: Zero artificial Rumble views, watch time, ad impressions, or ad clicks.</string>
+    <string name="ai_firebase_notice">Powered by Gemini via Firebase AI Logic with App Check attestation (English, Hindi, Gujarati streaming).</string>
+    <string name="action_save_settings">Save Settings</string>
+    <string name="action_load_settings">Load Settings</string>
+    <string name="action_reset_settings">Reset Settings</string>
+    <string name="action_restart">Restart</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_easy_cpm">Easy CPM</string>
+    <string name="nav_ai_chat">AI Chat</string>
+    <string name="nav_ops">Ops</string>
+    <string name="nav_all_modules">Start (23)</string>
+</resources>
